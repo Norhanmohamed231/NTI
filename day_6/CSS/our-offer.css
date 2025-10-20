@@ -1,0 +1,133 @@
+
+    /*nav*/
+    
+    *{
+        padding: 0px;
+        margin: 0px;
+    }
+    .nav-home{
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:15px;
+        background-color: rgb(250, 247, 247);
+        position:fixed;
+        z-index:100 ;
+        width:100%;
+        top:0;
+        left:0;
+
+    }
+    .nav-home .list ul{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        list-style-type: none;
+        font-size:20px;
+
+    }
+    .nav-home ul li a{
+        text-decoration: none;
+        color:brown;
+        margin-right: 20px;
+        display:inline-block;
+        
+
+    }
+    .nav-home ul li a:hover {
+        animation: upDown 0.6s infinite alternate ease-in-out;
+        transition:1s;
+   }
+
+    @keyframes upDown {
+        0%   { transform: translateY(0); }     
+        100% { transform: translateY(-10px);} 
+   }
+   .offer-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:50px;
+    background-color:rgb(76, 71, 71);
+    color:#fff;
+    text-align: center;
+    font-family:Arial, Helvetica, sans-serif;
+    animation: right 1s ease forwards;
+    transition: 1s;
+    padding: 35px;
+    margin-top: 100px;
+    
+    
+    
+   }
+   .color{
+        width:90px;
+        border-bottom: 2px solid brown;
+    }
+   @keyframes right{
+    0%{
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+   }
+   .offer-section .heading1{
+    margin-bottom: 20px;
+    font-size: 30px;
+   }
+   .offer-section .cards{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    text-align: center;
+    gap:20px;
+   }
+   .offer-section .card{
+    margin-left: 20px;
+    background-color: black;
+    padding: 5px 30px 20px 30px;
+    color:#fff;
+    border-radius: 10px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    flex-direction: column;
+    font-family:Arial, Helvetica, sans-serif;
+    gap:10px
+    
+   }
+
+   .offer-section .card img{
+    border-radius: 20px;
+   }
+   .offer-section .card h2{
+    font-size: 19px;
+   }
+   .offer-section .card .prices{
+    margin-top: 20px;
+   }
+   .offer-section .card .price1{
+    color:red;
+    text-decoration: line-through;
+    font-size: 18px;
+   }
+   .offer-section .card .price2{
+    font-size: 25px;
+    color:red;
+    margin-left: 5px;
+
+   }
+   .offer-section .card:hover{
+    transform: scale(1.1);
+    transition: 1s;
+   }
+   .offer-section .cards p{
+    word-spacing: 0.5px;
+    line-height: 25px;
+    font-size: 16px;
+    color:#ffffffbb;
+   }
